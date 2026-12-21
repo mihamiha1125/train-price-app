@@ -11320,5 +11320,56 @@
     "recentMedian": 3685
    }
   }
+ },
+ {
+  "time": "2026-12-21T09:49:55+09:00",
+  "slot": "朝",
+  "data": {
+   "all": {
+    "yahooAvg": 9365,
+    "yahooMin": 1,
+    "yahooMax": 2257000,
+    "total": 103883,
+    "recentCount": 100,
+    "recentAvg": 10295,
+    "recentMedian": 2825
+   },
+   "n": {
+    "yahooAvg": 6863,
+    "yahooMin": 1,
+    "yahooMax": 696888,
+    "total": 123672,
+    "recentCount": 100,
+    "recentAvg": 5100,
+    "recentMedian": 3990
+   },
+   "ho": {
+    "yahooAvg": 14916,
+    "yahooMin": 1,
+    "yahooMax": 1069000,
+    "total": 35101,
+    "recentCount": 100,
+    "recentAvg": 13471,
+    "recentMedian": 6000
+   },
+   "kato": {
+    "yahooAvg": 7296,
+    "yahooMin": 1,
+    "yahooMax": 696888,
+    "total": 31732,
+    "recentCount": 100,
+    "recentAvg": 4499,
+    "recentMedian": 2150
+   },
+   "tomix": {
+    "yahooAvg": 8941,
+    "yahooMin": 1,
+    "yahooMax": 696888,
+    "total": 20444,
+    "recentCount": 100,
+    "recentAvg": 5773,
+    "recentMedian": 3916
+   }
+  }
  }
 ]
